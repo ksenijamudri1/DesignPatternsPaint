@@ -1,0 +1,44 @@
+# Compiled output
+bin/
+build/
+out/
+target/
+*.class
+
+# Packaged files (third-party libraries in lib/ stay tracked)
+*.jar
+!lib/*.jar
+!**/lib/*.jar
+*.war
+*.ear
+
+# Logs and crash dumps
+*.log
+hs_err_pid*
+replay_pid*
+
+# Secrets and local configuration
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+credentials*
+secrets*
+
+# IDE workspace files
+.metadata/
+.recommenders/
+RemoteSystemsTempFiles/
+.idea/
+*.iml
+.vscode/
+*.swp
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
